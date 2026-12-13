@@ -7,6 +7,7 @@
 ![Go Version](https://img.shields.io/badge/Go-1.25-00ADD8?style=flat&logo=go)
 ![Framework](https://img.shields.io/badge/Framework-Gin-00ADD8?style=flat&logo=go)
 ![Database](https://img.shields.io/badge/Database-SQLite-003B57?style=flat&logo=sqlite)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Online-brightgreen?style=flat)](https://dompetpintar.a76labs.online)
 
 **MoneyBot / DompetPintar** adalah sistem manajemen keuangan personal hybrid berkinerja tinggi yang menggabungkan kecepatan **Telegram Bot** dengan kelengkapan **Web Dashboard**. Dibangun menggunakan **Go (Golang)** untuk efisiensi dan skalabilitas, backend ini menangani pencatatan transaksi real-time, manajemen langganan, serta verifikasi pembayaran otomatis berbasis **OCR (Optical Character Recognition)**.
 
